@@ -1,269 +1,216 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Iis Nurkholishoh</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iis Nurkholishoh — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
 
-    <!-- NAVBAR -->
-    <header>
-        <nav class="navbar">
-            <h2 class="logo">IIS<span>.</span></h2>
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <h2 class="logo">IIS<span>.</span></h2>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About Me</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+  <!-- HOME -->
+  <section id="home" class="home">
+    <div class="home-content">
+      <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+      <h1>Hi, I'm <span>Iis Nurkholishoh</span></h1>
+      <h3>Information Systems Student</h3>
+      <p>
+        Interested in Technology, Web Development,
+        Programming, and Digital Creativity.
+      </p>
+      <a href="#about" class="btn">Explore More</a>
+    </div>
+  </section>
 
-    <!-- HOME -->
-    <section id="home" class="home">
-        <div class="home-content">
-            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+  <!-- ABOUT ME -->
+  <section id="about" class="section">
+    <div class="section-title">
+      <p>GET TO KNOW ME</p>
+      <h2>About <span>Me</span></h2>
+    </div>
 
-            <h1>Hi, I'm <span>Iis Nurkholishoh</span></h1>
+    <div class="about-content">
+      <div class="profile-circle">
+        <img src="profile.png" alt="Foto Profil Iis" />
+      </div>
 
-            <h3>Information Systems Student</h3>
-
-            <p>
-                Interested in Technology, Web Development,
-                Programming, and Digital Creativity.
-            </p>
-
-            <a href="#about" class="btn">Explore More</a>
-        </div>
-    </section>
-
-    <!-- ABOUT ME -->
-    <section id="about" class="section">
-        <div class="section-title">
-            <p>GET TO KNOW ME</p>
-            <h2>About <span>Me</span></h2>
-        </div>
-
-        <div class="about-content">
-
-            <div class="profile-circle">
-                <img src="profile.png" alt="Foto Profil Iis">
-            </div>
-
-            <div class="about-text">
-                <h3>Iis Nurkholishoh</h3>
-
-                <h4>Mahasiswa Sistem Informasi</h4>
-
-                <p>
-                    Saya memiliki semangat belajar yang tinggi,
-                    mampu beradaptasi dengan hal baru, dan selalu
-                    berusaha mengembangkan kemampuan diri.
-                    Bagi saya, setiap pengalaman merupakan
-                    kesempatan untuk belajar, berkembang,
-                    dan menciptakan sesuatu yang bermanfaat.
-                </p>
-
-                <p>
-                    Saya memiliki ketertarikan terhadap teknologi
-                    informasi, pemrograman, pengembangan website,
-                    serta desain digital.
-                </p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- EDUCATION -->
-    <section id="education" class="section education">
-
-        <div class="section-title">
-            <p>MY BACKGROUND</p>
-            <h2>My <span>Education</span></h2>
-        </div>
-
-        <div class="education-container">
-
-            <div class="education-card">
-                <span>01</span>
-                <h3>Perguruan Tinggi</h3>
-                <h4>Universitas Gunadarma</h4>
-                <p>Program Studi Sistem Informasi</p>
-                <small>2025 - Sekarang</small>
-                <p class="status">Masih Menempuh Pendidikan</p>
-            </div>
-
-            <div class="education-card">
-                <span>02</span>
-                <h3>SMA / SMK</h3>
-                <h4>SMA Negeri 1 Lemahabang</h4>
-                <small>2022 - 2025</small>
-            </div>
-
-            <div class="education-card">
-                <span>03</span>
-                <h3>SMP</h3>
-                <h4>SMP Negeri 1 Lemahabang</h4>
-                <small>2019 - 2022</small>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section id="skills" class="section">
-
-        <div class="section-title">
-            <p>WHAT I CAN DO</p>
-            <h2>My <span>Skills</span></h2>
-        </div>
-
-        <div class="skills-container">
-
-            <!-- TECHNICAL SKILLS -->
-            <div class="skill-card">
-
-                <h3>Technical Skills</h3>
-
-                <div class="skill-item">
-                    <h4>Web Development</h4>
-                    <p>Website Development</p>
-                </div>
-
-                <div class="skill-item">
-                    <h4>Front-End Development</h4>
-                    <p>Website Interface Development</p>
-                </div>
-
-                <div class="skill-item">
-                    <h4>UI/UX Design</h4>
-                    <p>User Interface & User Experience</p>
-                </div>
-
-                <div class="skill-item">
-                    <h4>System Development</h4>
-                    <p>Basic System Development</p>
-                </div>
-
-                <div class="skill-item">
-                    <h4>Algorithm & Flowchart</h4>
-                    <p>Basic Programming Logic</p>
-                </div>
-
-                <div class="skill-item">
-                    <h4>Microsoft Word</h4>
-                    <p>Document Processing</p>
-                </div>
-
-                <div class="skill-item">
-                    <h4>Microsoft Excel</h4>
-                    <p>Basic Data Processing</p>
-                </div>
-
-            </div>
-
-            <!-- CREATIVE SKILLS -->
-            <div class="skill-card">
-
-                <h3>Creative Skills</h3>
-
-                <div class="skill-item">
-                    <h4>Canva Design</h4>
-                    <p>Graphic Design & Promotion</p>
-                </div>
-
-                <div class="skill-item">
-                    <h4>Presentation Design</h4>
-                    <p>Visual Presentation</p>
-                </div>
-
-                <div class="skill-item">
-                    <h4>Digital Poster Design</h4>
-                    <p>Digital Promotional Poster</p>
-                </div>
-
-                <div class="skill-item">
-                    <h4>Video Content Creation</h4>
-                    <p>Creative & Promotional Content</p>
-                </div>
-
-                <div class="skill-item">
-                    <h4>Content Creation</h4>
-                    <p>Digital Content Development</p>
-                </div>
-
-                <div class="skill-item">
-                    <h4>Creative Thinking</h4>
-                    <p>Creative Ideas & Problem Solving</p>
-                </div>
-
-            </div>
-
-            <!-- TOOLS & APPLICATIONS -->
-            <div class="skill-card tools-card">
-
-                <h3>Tools & Applications</h3>
-
-                <div class="tools-list">
-                    <div class="tool">Visual Studio Code</div>
-                    <div class="tool">Canva</div>
-                    <div class="tool">Microsoft Word</div>
-                    <div class="tool">Microsoft Excel</div>
-                    <div class="tool">Microsoft PowerPoint</div>
-                </div>
-
-            </div>
-
-        </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="section contact">
-
-        <div class="section-title">
-            <p>LET'S CONNECT</p>
-            <h2>Contact <span>Me</span></h2>
-        </div>
-
-        <p class="contact-text">
-            Thank you for visiting my portfolio.
-            Feel free to connect with me through the platforms below.
+      <div class="about-text">
+        <h3>Iis Nurkholishoh</h3>
+        <h4>Mahasiswa Sistem Informasi</h4>
+        <p>
+          Saya memiliki semangat belajar yang tinggi, mampu beradaptasi dengan hal baru,
+          dan selalu berusaha mengembangkan kemampuan diri. Bagi saya, setiap pengalaman
+          merupakan kesempatan untuk belajar, berkembang, dan menciptakan sesuatu yang bermanfaat.
         </p>
+        <p>
+          Saya memiliki ketertarikan terhadap teknologi informasi, pemrograman,
+          pengembangan website, serta desain digital.
+        </p>
+      </div>
+    </div>
+  </section>
 
-        <div class="contact-container">
+  <!-- EDUCATION -->
+  <section id="education" class="section education">
+    <div class="section-title">
+      <p>MY BACKGROUND</p>
+      <h2>My <span>Education</span></h2>
+    </div>
 
-            <a href="mailto:nurkholishohiis@gmail.com"
-             class="contact-card">
+    <div class="education-container">
+      <div class="education-card">
+        <span>01</span>
+        <h3>Perguruan Tinggi</h3>
+        <h4>Universitas Gunadarma</h4>
+        <p>Program Studi Sistem Informasi</p>
+        <small>2025 - Sekarang</small>
+        <p class="status">Masih Menempuh Pendidikan</p>
+      </div>
 
-                <h3>Email</h3>
-                <p>nurkholishohiis@gmail.com</p>
+      <div class="education-card">
+        <span>02</span>
+        <h3>SMA / SMK</h3>
+        <h4>SMA Negeri 1 Lemahabang</h4>
+        <small>2022 - 2025</small>
+      </div>
 
-            </a>
+      <div class="education-card">
+        <span>03</span>
+        <h3>SMP</h3>
+        <h4>SMP Negeri 1 Lemahabang</h4>
+        <small>2019 - 2022</small>
+      </div>
+    </div>
+  </section>
 
-            <a href="https://www.instagram.com/iis_nrkhlss/"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="contact-card">
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="section-title">
+      <p>WHAT I CAN DO</p>
+      <h2>My <span>Skills</span></h2>
+    </div>
 
-                <h3>Instagram</h3>
-                <p>@iis_nrkhlss</p>
-
-            </a>
-
+    <div class="skills-container">
+      <!-- TECHNICAL SKILLS -->
+      <div class="skill-card">
+        <h3>Technical Skills</h3>
+        <div class="skill-item">
+          <h4>Web Development</h4>
+          <p>Website Development</p>
         </div>
+        <div class="skill-item">
+          <h4>Front-End Development</h4>
+          <p>Website Interface Development</p>
+        </div>
+        <div class="skill-item">
+          <h4>UI/UX Design</h4>
+          <p>User Interface & User Experience</p>
+        </div>
+        <div class="skill-item">
+          <h4>System Development</h4>
+          <p>Basic System Development</p>
+        </div>
+        <div class="skill-item">
+          <h4>Algorithm & Flowchart</h4>
+          <p>Basic Programming Logic</p>
+        </div>
+        <div class="skill-item">
+          <h4>Microsoft Word</h4>
+          <p>Document Processing</p>
+        </div>
+        <div class="skill-item">
+          <h4>Microsoft Excel</h4>
+          <p>Basic Data Processing</p>
+        </div>
+      </div>
 
-    </section>
+      <!-- CREATIVE SKILLS -->
+      <div class="skill-card">
+        <h3>Creative Skills</h3>
+        <div class="skill-item">
+          <h4>Canva Design</h4>
+          <p>Graphic Design & Promotion</p>
+        </div>
+        <div class="skill-item">
+          <h4>Presentation Design</h4>
+          <p>Visual Presentation</p>
+        </div>
+        <div class="skill-item">
+          <h4>Digital Poster Design</h4>
+          <p>Digital Promotional Poster</p>
+        </div>
+        <div class="skill-item">
+          <h4>Video Content Creation</h4>
+          <p>Creative & Promotional Content</p>
+        </div>
+        <div class="skill-item">
+          <h4>Content Creation</h4>
+          <p>Digital Content Development</p>
+        </div>
+        <div class="skill-item">
+          <h4>Creative Thinking</h4>
+          <p>Creative Ideas & Problem Solving</p>
+        </div>
+      </div>
 
-    <!-- FOOTER -->
-    <footer>
-        <p>© 2026 Iis Nurkholishoh. All Rights Reserved.</p>
-    </footer>
+      <!-- TOOLS & APPLICATIONS -->
+      <div class="skill-card tools-card">
+        <h3>Tools & Applications</h3>
+        <div class="tools-list">
+          <div class="tool">Visual Studio Code</div>
+          <div class="tool">Canva</div>
+          <div class="tool">Microsoft Word</div>
+          <div class="tool">Microsoft Excel</div>
+          <div class="tool">Microsoft PowerPoint</div>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="section-title">
+      <p>LET'S CONNECT</p>
+      <h2>Contact <span>Me</span></h2>
+    </div>
+
+    <p class="contact-text">
+      Thank you for visiting my portfolio.
+      Feel free to connect with me through the platforms below.
+    </p>
+
+    <div class="contact-container">
+      <a href="mailto:nurkholishohiis@gmail.com" class="contact-card">
+        <h3>Email</h3>
+        <p>nurkholishohiis@gmail.com</p>
+      </a>
+
+      <a href="https://www.instagram.com/iis_nrkhlss/" target="_blank" rel="noopener noreferrer" class="contact-card">
+        <h3>Instagram</h3>
+        <p>@iis_nrkhlss</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Iis Nurkholishoh. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
